@@ -1,0 +1,6 @@
+__pycache__/*
+build/
+input/
+output/
+user_data/*
+user_data_*/
